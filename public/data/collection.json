@@ -3305,36 +3305,6 @@
       "updated_at": "2026-04-18T16:21:28.150Z"
     },
     {
-      "id": "n500",
-      "species": "Genesect",
-      "dex_number": 649,
-      "form": null,
-      "nickname": null,
-      "gender": "Genderless",
-      "level": 100,
-      "nature": "Hasty",
-      "ability": "Download",
-      "is_hidden_ability": false,
-      "ot_name": "GF",
-      "ot_tid": "11016",
-      "language_tag": "ENG",
-      "origin_mark": "Kalos",
-      "current_location": "Home",
-      "is_shiny": false,
-      "is_event": true,
-      "is_alpha": false,
-      "is_available_for_trade": true,
-      "poke_ball": "Cherish Ball",
-      "ribbons": [],
-      "marks": [],
-      "tags": [
-        "legendary"
-      ],
-      "notes": null,
-      "created_at": "2026-04-18T16:21:47.427Z",
-      "updated_at": "2026-04-18T16:21:47.427Z"
-    },
-    {
       "id": "6cgd",
       "species": "Cobalion",
       "dex_number": 638,
